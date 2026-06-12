@@ -7,7 +7,7 @@ services:
       - POSTGRES_USER=odoo
       - POSTGRES_PASSWORD=8BPr72IkeIvthxwZNCWD
       - POSTGRES_DB=postgres
-    restart: always             # run as a service
+    restart: always             # run as a servicez
     volumes:
       - ./postgresql:/var/lib/postgresql/data
 
